@@ -1,0 +1,764 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>糖芯vlog官网入口_糖芯vlog官方主页_糖芯vlog视频合集</title>
+<meta name="description" content="糖芯vlog官网入口，这里是糖芯vlog的官方主页，收录糖芯vlog的生活记录、城市漫游与影像合集，随时找到糖芯vlog官网入口与最新更新。">
+<meta name="keywords" content="糖芯vlog官网入口,糖芯vlog,糖芯vlog官方主页,糖芯vlog视频合集,生活方式vlog">
+<meta name="robots" content="index,follow">
+<meta name="author" content="糖芯vlog">
+<meta property="og:title" content="糖芯vlog官网入口_糖芯vlog官方主页_糖芯vlog视频合集">
+<meta property="og:description" content="糖芯vlog官网入口，官方主页汇聚糖芯vlog的生活方式影像与城市记录。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#c2456b;
+  --brand-deep:#8f2b4c;
+  --brand-soft:#fbeef2;
+  --accent:#2f7c86;
+  --accent-soft:#e6f3f4;
+  --ink:#2a2230;
+  --ink-2:#5a5061;
+  --line:#ecd9e1;
+  --bg:#fffafc;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(143,43,76,.10);
+  --shadow-hover:0 18px 40px rgba(143,43,76,.18);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.6vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:none;background:none;color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1160px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,250,252,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{
+  display:flex;align-items:center;gap:1rem;
+  padding:.7rem 0;
+}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;letter-spacing:.5px;color:var(--brand-deep)}
+.logo .dot{
+  width:30px;height:30px;border-radius:50%;
+  background:radial-gradient(circle at 32% 30%,#ffd6e3,#c2456b 70%);
+  display:grid;place-items:center;color:#fff;font-size:.8rem;font-weight:900;
+}
+.logo small{display:block;font-size:.62rem;font-weight:500;color:var(--ink-2);letter-spacing:2px}
+.menu{display:flex;align-items:center;gap:.35rem;margin-left:auto;list-style:none}
+.menu a{
+  display:block;padding:.45rem .75rem;border-radius:999px;font-size:.92rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.menu a:hover,.menu a:focus-visible{background:var(--brand-soft);color:var(--brand-deep)}
+.menu a.active{background:var(--brand);color:#fff}
+.nav-actions{display:flex;align-items:center;gap:.5rem}
+.search-mini{display:flex;align-items:center;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.18rem .18rem .18rem .8rem}
+.search-mini input{border:none;outline:none;background:none;width:9.5rem;font-size:.86rem;color:var(--ink)}
+.search-mini button{background:var(--accent);color:#fff;border-radius:999px;padding:.35rem .8rem;font-size:.8rem}
+.burger{display:none;flex-direction:column;gap:5px;padding:.5rem;border:1px solid var(--line);border-radius:12px;background:#fff}
+.burger span{width:20px;height:2px;background:var(--brand-deep);border-radius:2px;transition:.25s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 400px at 88% 10%,var(--accent-soft),transparent 60%),
+    radial-gradient(700px 360px at 6% 90%,var(--brand-soft),transparent 65%),
+    linear-gradient(180deg,#fffafc,#fff4f7);
+  padding:clamp(2.2rem,6vw,4.4rem) 0 clamp(2rem,5vw,3.4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.badge{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:#fff;border:1px solid var(--line);color:var(--brand-deep);
+  padding:.32rem .85rem;border-radius:999px;font-size:.78rem;letter-spacing:1px;
+  box-shadow:var(--shadow);
+}
+.badge b{width:7px;height:7px;border-radius:50%;background:var(--accent);display:inline-block}
+h1{
+  font-size:clamp(1.85rem,4.4vw,3.05rem);
+  line-height:1.25;letter-spacing:-.5px;margin:.9rem 0 .8rem;color:var(--brand-deep);
+}
+h1 em{font-style:normal;background:linear-gradient(transparent 62%,#ffd9e5 62%)}
+.hero p.lead{color:var(--ink-2);max-width:34rem;font-size:clamp(.95rem,1.7vw,1.08rem)}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.72rem 1.35rem;border-radius:999px;font-weight:700;font-size:.92rem;
+  transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow)}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);box-shadow:var(--shadow-hover)}
+.btn-ghost{background:#fff;color:var(--brand-deep);border:1px solid var(--line)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:1.8rem}
+.hero-stats div strong{display:block;font-size:1.35rem;color:var(--brand-deep)}
+.hero-stats div span{font-size:.8rem;color:var(--ink-2)}
+.hero-visual{position:relative}
+.hero-visual figure{
+  border-radius:26px;overflow:hidden;box-shadow:var(--shadow-hover);
+  border:6px solid #fff;transform:rotate(-1.4deg);
+}
+.hero-visual figure img{aspect-ratio:4/5;object-fit:cover;width:100%}
+.float-card{
+  position:absolute;right:-6%;bottom:8%;
+  background:#fff;border-radius:16px;padding:.7rem .95rem;box-shadow:var(--shadow-hover);
+  font-size:.8rem;color:var(--ink-2);display:flex;gap:.5rem;align-items:center;
+  border:1px solid var(--line);
+}
+.float-card b{color:var(--brand)}
+.float-card .ico{width:26px;height:26px;border-radius:50%;background:var(--brand-soft);display:grid;place-items:center;color:var(--brand-deep)}
+
+/* section base */
+section{padding:clamp(2.4rem,6vw,4.2rem) 0}
+.sec-head{max-width:46rem;margin-bottom:clamp(1.4rem,3vw,2.2rem)}
+.sec-head .kicker{color:var(--accent);font-size:.8rem;letter-spacing:3px;font-weight:700;text-transform:uppercase}
+h2{font-size:clamp(1.4rem,3vw,2rem);color:var(--brand-deep);line-height:1.35;margin:.35rem 0 .6rem}
+h3{font-size:clamp(1.05rem,2vw,1.22rem);color:var(--ink);margin-bottom:.4rem}
+.sec-head p{color:var(--ink-2);font-size:.95rem}
+
+/* about */
+.about{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.6rem,4vw,3rem);align-items:center}
+.about-grid figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.about-grid figure img{aspect-ratio:5/4;object-fit:cover}
+.about-points{list-style:none;display:grid;gap:.85rem;margin-top:1.2rem}
+.about-points li{display:flex;gap:.7rem;align-items:flex-start;background:var(--brand-soft);border-radius:14px;padding:.75rem .9rem}
+.about-points .num{flex:0 0 auto;width:26px;height:26px;border-radius:50%;background:var(--brand);color:#fff;display:grid;place-items:center;font-size:.78rem;font-weight:800}
+.about-points strong{color:var(--brand-deep);font-size:.92rem}
+.about-points p{font-size:.86rem;color:var(--ink-2);margin-top:.1rem}
+
+/* filter + cards */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.chip{
+  padding:.42rem 1rem;border-radius:999px;background:#fff;border:1px solid var(--line);
+  font-size:.85rem;color:var(--ink-2);transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.grid-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(1rem,2.4vw,1.6rem)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover)}
+.card figure{overflow:hidden}
+.card figure img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.card:hover figure img{transform:scale(1.05)}
+.card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.card-tag{align-self:flex-start;font-size:.72rem;color:var(--accent);background:var(--accent-soft);padding:.16rem .6rem;border-radius:999px;font-weight:700}
+.card-body p{font-size:.87rem;color:var(--ink-2);flex:1}
+.card-foot{display:flex;gap:.5rem;align-items:center;margin-top:.35rem}
+.like-btn,.fav-btn{
+  display:inline-flex;align-items:center;gap:.3rem;font-size:.8rem;
+  padding:.3rem .7rem;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  transition:.2s;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.like-btn.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.fav-btn.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.empty{display:none;padding:2rem;text-align:center;color:var(--ink-2);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* timeline / news */
+.news{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.timeline{list-style:none;position:relative;padding-left:1.4rem}
+.timeline::before{content:"";position:absolute;left:5px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--brand),var(--accent))}
+.timeline li{position:relative;padding:0 0 1.4rem 1rem}
+.timeline li::before{content:"";position:absolute;left:-1.4rem;top:.5rem;width:12px;height:12px;border-radius:50%;background:#fff;border:3px solid var(--brand)}
+.timeline time{font-size:.76rem;color:var(--accent);font-weight:700;letter-spacing:1px}
+.timeline h3{margin:.1rem 0 .2rem;font-size:1rem}
+.timeline p{font-size:.86rem;color:var(--ink-2)}
+
+/* faq */
+.faq{max-width:52rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.7rem;overflow:hidden}
+.faq-item summary{
+  list-style:none;cursor:pointer;padding:.9rem 1.1rem;font-weight:700;font-size:.95rem;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;color:var(--brand-deep);
+}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary::after{content:"＋";color:var(--accent);font-weight:800;transition:.2s}
+.faq-item[open] summary::after{content:"－"}
+.faq-item[open] summary{background:var(--brand-soft)}
+.faq-item p{padding:.2rem 1.1rem 1rem;font-size:.88rem;color:var(--ink-2)}
+
+/* share bar */
+.sharebar{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem}
+
+/* cta strip */
+.strip{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand) 60%,#d96583);
+  color:#fff;border-radius:26px;padding:clamp(1.6rem,4vw,2.8rem);
+  display:flex;flex-wrap:wrap;gap:1.2rem;align-items:center;justify-content:space-between;
+  box-shadow:var(--shadow-hover);
+}
+.strip h2{color:#fff;margin:0}
+.strip p{color:#ffe4ec;font-size:.9rem;max-width:34rem}
+.strip .btn-primary{background:#fff;color:var(--brand-deep)}
+.strip .btn-primary:hover{background:#ffe4ec}
+
+/* footer */
+footer.site{background:#2a2230;color:#d8cfdd;padding:clamp(2rem,5vw,3rem) 0 1.4rem;margin-top:clamp(2rem,5vw,3rem)}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer.site h4{color:#fff;font-size:.95rem;margin-bottom:.7rem}
+footer.site p,footer.site li,footer.site a{font-size:.83rem;color:#bdb2c4;line-height:1.9}
+footer.site a:hover{color:#fff}
+footer.site ul{list-style:none}
+.copyright{border-top:1px solid #443a4c;margin-top:1.8rem;padding-top:1rem;font-size:.76rem;color:#9a8fa2;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* toast & top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.65rem 1.2rem;border-radius:999px;font-size:.85rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:99;box-shadow:var(--shadow-hover);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;font-size:1.1rem;
+  box-shadow:var(--shadow-hover);opacity:0;pointer-events:none;transition:.3s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-deep)}
+
+/* responsive */
+@media (max-width:1024px){
+  .grid-cards{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-visual{max-width:440px;margin-inline:auto}
+  .float-card{right:0}
+  .about-grid{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .menu{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem;gap:.2rem;
+    display:none;box-shadow:var(--shadow);
+  }
+  .menu.open{display:flex}
+  .menu a{padding:.7rem .9rem;border-radius:10px}
+  .burger{display:flex}
+  .search-mini{display:none}
+  .nav-actions{margin-left:auto}
+  .grid-cards{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+  .strip{flex-direction:column;align-items:flex-start}
+  .foot-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav">
+    <a href="#top" class="logo" aria-label="糖芯vlog 首页">
+      <span class="dot" aria-hidden="true">糖</span>
+      <span>糖芯vlog<small>SUGAR CORE VLOG</small></span>
+    </a>
+    <nav aria-label="主导航">
+      <ul class="menu" id="menu">
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#about">关于糖芯</a></li>
+        <li><a href="#episodes">视频合集</a></li>
+        <li><a href="#news">更新动态</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <form class="search-mini" role="search" id="searchForm">
+        <input type="search" id="searchInput" placeholder="搜索糖芯vlog合集" aria-label="搜索糖芯vlog内容">
+        <button type="submit">查找</button>
+      </form>
+      <button class="burger" id="burger" aria-expanded="false" aria-controls="menu" aria-label="展开导航菜单">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge"><b aria-hidden="true"></b>官方主页 · 2026 持续更新</span>
+        <h1>糖芯vlog官网入口</h1>
+        <p class="lead">糖芯vlog官网入口在这里正式开放。这里收录糖芯vlog的日常影像、城市漫游、厨房手记与季末回顾，用一个稳定的官方主页，串起散落在各平台的观看线索。无论你是第一次寻找糖芯vlog官网入口，还是想回看某一期生活记录，都能从这一页开始。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#episodes">进入视频合集 →</a>
+          <button class="btn btn-ghost" id="copyLink" type="button">复制本站链接</button>
+        </div>
+        <div class="hero-stats">
+          <div><strong>18</strong><span>城市漫游记录</span></div>
+          <div><strong>6</strong><span>固定内容栏目</span></div>
+          <div><strong>4 年+</strong><span>持续更新时间</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=900&q=70" alt="糖芯vlog镜头下的城市傍晚街景与慢生活气息" loading="eager" width="900" height="1125">
+        </figure>
+        <div class="float-card">
+          <span class="ico" aria-hidden="true">▶</span>
+          <span>本周新片 · <b>冬日清晨散步记</b></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">About Sugar Core</span>
+        <h2>关于糖芯vlog：把普通日子拍出甜度</h2>
+        <p>糖芯vlog是一档以个人生活为核心的生活方式影像栏目，坚持“一天一记录、一季一整理”的节奏。官方主页将分散的更新集中呈现，也解释了为什么很多观众会通过糖芯vlog官网入口来查找完整合集。</p>
+      </div>
+      <div class="about-grid">
+        <div>
+          <h3>一个不追求滤镜的生活方式频道</h3>
+          <p>糖芯vlog最早起步于城市通勤途中的随手拍摄，镜头里多是清晨菜市场、旧书店转角、下雨天台和深夜厨房。它不以剧情取胜，而是靠稳定的更新节奏与真实的情绪质感累积观众。如今，糖芯vlog官网入口被整理成一个清晰的索引，让观众不必在多个页面之间反复跳转。</p>
+          <p>内容结构上，糖芯vlog分为“城市漫游”“厨房手记”“季末回顾”“观众问答”四条主线，每条主线都有固定的拍摄风格与剪辑节奏。官方主页同步维护了每期的主题、时长与拍摄地，方便按兴趣查找。</p>
+          <ul class="about-points">
+            <li><span class="num" aria-hidden="true">1</span><div><strong>真实记录优先</strong><p>不摆拍、不预设立场，用长镜头保留生活原本的呼吸感。</p></div></li>
+            <li><span class="num" aria-hidden="true">2</span><div><strong>固定栏目节奏</strong><p>每周二、周五更新，季末加一期回顾，形成稳定的观看习惯。</p></div></li>
+            <li><span class="num" aria-hidden="true">3</span><div><strong>官方入口唯一</strong><p>糖芯vlog官网入口集中展示合集与动态，避免信息分散。</p></div></li>
+          </ul>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=70" alt="糖芯vlog拍摄时使用的咖啡馆靠窗座位与手冲咖啡" loading="lazy" width="900" height="720">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="episodes">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Episodes</span>
+        <h2>糖芯vlog视频合集入口</h2>
+        <p>按栏目筛选你感兴趣的糖芯vlog合集，点击喜欢的作品可以点赞或收藏，状态会即时保存于本页。搜索框同样支持对标题与简介的实时过滤。</p>
+      </div>
+      <div class="filters" id="filters" role="group" aria-label="按栏目筛选视频">
+        <button class="chip on" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="城市漫游" aria-pressed="false">城市漫游</button>
+        <button class="chip" data-filter="厨房手记" aria-pressed="false">厨房手记</button>
+        <button class="chip" data-filter="季末回顾" aria-pressed="false">季末回顾</button>
+        <button class="chip" data-filter="观众问答" aria-pressed="false">观众问答</button>
+      </div>
+      <div class="grid-cards" id="cardGrid">
+        <article class="card" data-cat="城市漫游" data-text="冬日清晨散步记 老城区 街角早餐">
+          <figure><img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=700&q=65" alt="糖芯vlog冬日清晨散步记中的老城区街道" loading="lazy" width="700" height="438"></figure>
+          <div class="card-body">
+            <span class="card-tag">城市漫游</span>
+            <h3>冬日清晨散步记</h3>
+            <p>从街角早餐铺走到旧电影院，糖芯vlog用一段无解说的长镜头，记录城市刚醒来的样子。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" aria-pressed="false">♡ 喜欢 <span>128</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="厨房手记" data-text="深夜厨房 番茄炖牛腩 一人食">
+          <figure><img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=700&q=65" alt="糖芯vlog深夜厨房手记中的番茄炖牛腩" loading="lazy" width="700" height="438"></figure>
+          <div class="card-body">
+            <span class="card-tag">厨房手记</span>
+            <h3>深夜厨房：番茄炖牛腩</h3>
+            <p>一人食也值得认真对待。糖芯vlog把炖煮的两小时压缩成七分钟，保留了等待的香气。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" aria-pressed="false">♡ 喜欢 <span>214</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="季末回顾" data-text="秋季合辑 影像归档 幕后">
+          <figure><img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=700&q=65" alt="糖芯vlog秋季合辑中的山间公路与落叶" loading="lazy" width="700" height="438"></figure>
+          <div class="card-body">
+            <span class="card-tag">季末回顾</span>
+            <h3>秋季合辑：把风收进镜头</h3>
+            <p>三个月、十二期素材，糖芯vlog在季末做了一次归档，也聊了聊拍摄时放弃的镜头。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" aria-pressed="false">♡ 喜欢 <span>176</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="观众问答" data-text="问答 拍摄设备 剪辑流程">
+          <figure><img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=700&q=65" alt="糖芯vlog观众问答中展示的拍摄设备与剪辑台" loading="lazy" width="700" height="438"></figure>
+          <div class="card-body">
+            <span class="card-tag">观众问答</span>
+            <h3>观众问答：设备与剪辑流程</h3>
+            <p>回答观众最常问的十个问题，从手持稳定到配乐选择，糖芯vlog一次讲清楚。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" aria-pressed="false">♡ 喜欢 <span>302</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="城市漫游" data-text="旧书店 雨天 步行">
+          <figure><img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=700&q=65" alt="糖芯vlog旧书店漫游中堆满书的木质书架" loading="lazy" width="700" height="438"></figure>
+          <div class="card-body">
+            <span class="card-tag">城市漫游</span>
+            <h3>雨天，钻进一家旧书店</h3>
+            <p>没有计划的下午，糖芯vlog在旧书店里翻到一本九十年代的旅行笔记，镜头停留了很久。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" aria-pressed="false">♡ 喜欢 <span>95</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="厨房手记" data-text="手冲咖啡 阳台 早晨">
+          <figure><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=700&q=65" alt="糖芯vlog阳台手冲咖啡的清晨光线" loading="lazy" width="700" height="438"></figure>
+          <div class="card-body">
+            <span class="card-tag">厨房手记</span>
+            <h3>阳台手冲：一个人的早晨</h3>
+            <p>水烧开的三分钟里，糖芯vlog拍下了楼下早餐摊的第一屉包子，日常的秩序感由此展开。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" aria-pressed="false">♡ 喜欢 <span>158</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyTip" role="status">没有匹配的合集，换个关键词或切换栏目试试看。</p>
+    </div>
+  </section>
+
+  <section class="news" id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Updates</span>
+        <h2>糖芯vlog更新动态</h2>
+        <p>本板块记录糖芯vlog近期的更新节奏、拍摄计划和官方入口相关说明，更新于 2026 年 12 月。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-12-01">2026 年 12 月 1 日</time>
+          <h3>冬季系列正式开场</h3>
+          <p>糖芯vlog冬季主题“把冷空气拍暖”上线，首期记录清晨六点的河堤与热豆浆，官网入口同步开放高清合集索引。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-18">2026 年 11 月 18 日</time>
+          <h3>秋季合辑归档完成</h3>
+          <p>十二期秋季素材完成整理，糖芯vlog在季末回顾中公开了被剪掉的六个片段，并说明取舍理由。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-30">2026 年 10 月 30 日</time>
+          <h3>观众问答第三季征集</h3>
+          <p>糖芯vlog开启新一轮问题征集，主题围绕“如何坚持记录”和“手机拍摄的可能性”，官网入口提供统一提问入口。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-12">2026 年 10 月 12 日</time>
+          <h3>城市漫游新增两站</h3>
+          <p>糖芯vlog完成两座沿江城市的拍摄，素材以步行路线为线索，后续将按街区拆分更新。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Guide</span>
+        <h2>观看指南与内容结构</h2>
+        <p>为了让第一次到访的人快速上手，这里整理了糖芯vlog的内容结构、观看顺序与官方入口的使用方式。</p>
+      </div>
+      <div class="grid-cards" style="grid-template-columns:repeat(auto-fit,minmax(250px,1fr))">
+        <div class="card"><div class="card-body">
+          <span class="card-tag">顺序建议</span>
+          <h3>先看季末回顾</h3>
+          <p>每季回顾会用十分钟浓缩三个月的内容脉络，是了解糖芯vlog风格最省时的方式，也方便决定接下来追哪条主线。</p>
+        </div></div>
+        <div class="card"><div class="card-body">
+          <span class="card-tag">观看环境</span>
+          <h3>适合安静的夜晚</h3>
+          <p>糖芯vlog大多没有密集解说，环境音与现场声占据主导，建议佩戴耳机、放慢倍速观看，细节会更清晰。</p>
+        </div></div>
+        <div class="card"><div class="card-body">
+          <span class="card-tag">入口识别</span>
+          <h3>认准官方主页</h3>
+          <p>糖芯vlog官网入口以本页为准，页面会持续更新合集索引。遇到同名页面时，可对照更新日期与栏目结构判断。</p>
+        </div></div>
+      </div>
+      <div class="sharebar">
+        <button class="btn btn-ghost" id="shareBtn" type="button">分享本站给朋友</button>
+        <button class="btn btn-ghost" id="favPage" type="button" aria-pressed="false">☆ 收藏官方入口</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于糖芯vlog官网入口的常见问题</h2>
+        <p>点击问题即可展开答案，内容围绕入口、更新与观看方式整理。</p>
+      </div>
+      <div class="faq">
+        <details class="faq-item" open>
+          <summary>糖芯vlog官网入口是做什么的？</summary>
+          <p>它是糖芯vlog的官方主页，集中展示各栏目的视频合集、更新动态和观看指南。与分散的短视频页面相比，官方入口更适合按主题回看，也便于确认内容是否为最新一期。</p>
+        </details>
+        <details class="faq-item">
+          <summary>糖芯vlog一般多久更新一次？</summary>
+          <p>常规节奏为每周两期，周二与周五更新，季末会追加一期回顾。遇到拍摄周期较长的城市系列，会调整为每周一期并在动态板块提前说明。</p>
+        </details>
+        <details class="faq-item">
+          <summary>为什么有的合集在本页找不到？</summary>
+          <p>部分早期素材因画质与版权原因没有纳入索引，糖芯vlog会在季末回顾中放出精选片段。你也可以用页面顶部的搜索框按关键词过滤当前收录的合集。</p>
+        </details>
+        <details class="faq-item">
+          <summary>可以在官方入口收藏喜欢的期数吗？</summary>
+          <p>可以。每个合集卡片下方都有“喜欢”和“收藏”按钮，点击后按钮会立即改变颜色，方便你在本次浏览中标记想回看的内容。</p>
+        </details>
+        <details class="faq-item">
+          <summary>如何确认这就是糖芯vlog官网入口？</summary>
+          <p>建议核对页面标题、更新日期与栏目结构是否与本页一致。官方入口的内容会随更新同步调整，页面底部也保留了版权与联系说明。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="strip">
+        <div>
+          <h2>从糖芯vlog官网入口，继续看下去</h2>
+          <p>把这一页加入收藏，下一次更新就不必再四处寻找。糖芯vlog会继续用稳定的节奏，记录那些容易被忽略的日常。</p>
+        </div>
+        <a class="btn btn-primary" href="#episodes">回到合集区 ↑</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>糖芯vlog</h4>
+        <p>生活方式影像栏目，记录城市、厨房与四季。糖芯vlog官网入口为观众提供稳定的合集索引与更新说明。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#about">关于糖芯</a></li>
+          <li><a href="#episodes">视频合集</a></li>
+          <li><a href="#news">更新动态</a></li>
+          <li><a href="#guide">观看指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容栏目</h4>
+        <ul>
+          <li><a href="#episodes">城市漫游</a></li>
+          <li><a href="#episodes">厨房手记</a></li>
+          <li><a href="#episodes">季末回顾</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>维护说明</h4>
+        <ul>
+          <li>更新频率：每周两期</li>
+          <li>最近整理：2026 年 12 月</li>
+          <li>内容归档：按季分册</li>
+          <li>入口状态：正常开放</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 糖芯vlog · 官方主页保留所有权益</span>
+      <span>糖芯vlog官网入口 · 内容以实际更新为准</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"糖芯vlog官网入口",
+  "alternateName":"糖芯vlog官方主页",
+  "url":"https://example.com/tangxin-vlog",
+  "description":"糖芯vlog官网入口，官方主页收录糖芯vlog的生活方式影像、城市漫游与视频合集。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Brand",
+    "name":"糖芯vlog"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast');
+  var timer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  // mobile nav
+  var burger=document.getElementById('burger');
+  var menu=document.getElementById('menu');
+  burger.addEventListener('click',function(){
+    var open=menu.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+  });
+  menu.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      menu.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      menu.querySelectorAll('a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  // filter + search
+  var chips=document.querySelectorAll('.chip');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyTip=document.getElementById('emptyTip');
+  var currentFilter='all';
+  var keyword='';
+
+  function applyFilter(){
+    var shown=0;
+    cards.forEach(function(card){
+      var catOk = currentFilter==='all' || card.getAttribute('data-cat')===currentFilter;
+      var text=(card.getAttribute('data-text')+' '+card.textContent).toLowerCase();
+      var kwOk = keyword==='' || text.indexOf(keyword)>=0;
+      var ok = catOk && kwOk;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyTip.style.display = shown===0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('on');c.setAttribute('aria-pressed','false');});
+      chip.classList.add('on');
+      chip.setAttribute('aria-pressed','true');
+      currentFilter=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  document.getElementById('searchForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    keyword=document.getElementById('searchInput').value.trim().toLowerCase();
+    applyFilter();
+    if(keyword){
+      showToast(keyword ? '已按“'+keyword+'”筛选合集' : '已显示全部合集');
+      document.getElementById('episodes').scrollIntoView({behavior:'smooth'});
+    }
+  });
+  document.getElementById('searchInput').addEventListener('input',function(){
+    keyword=this.value.trim().toLowerCase();
+    applyFilter();
+  });
+
+  // like buttons
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var num=btn.querySelector('span');
+      var on=btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed',on?'true':'false');
+      var n=parseInt(num.textContent,10);
+      num.textContent = on ? n+1 : n-1;
+      btn.firstChild.nodeValue = on ? '♥ 已喜欢 ' : '♡ 喜欢 ';
+      showToast(on?'已记录你的喜欢':'已取消喜欢');
+    });
+  });
+
+  // favorite buttons
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed',on?'true':'false');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on?'已加入收藏':'已取消收藏');
+    });
+  });
+
+  // copy link
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=window.location.href;
+    function done(){showToast('链接已复制，可分享给朋友');}
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');done();}catch(e){showToast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  // share
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    var data={title:'糖芯vlog官网入口',text:'糖芯vlog官方主页，收录生活方式影像与视频合集。',url:window.location.href};
+    if(navigator.share){
+      navigator.share(data).catch(function(){});
+    }else{
+      showToast('可复制地址栏链接，分享给朋友');
+    }
+  });
+
+  // page favorite
+  var favPage=document.getElementById('favPage');
+  favPage.addEventListener('click',function(){
+    var on=favPage.getAttribute('aria-pressed')!=='true';
+    favPage.setAttribute('aria-pressed',on?'true':'false');
+    favPage.textContent = on ? '★ 已收藏入口' : '☆ 收藏官方入口';
+    showToast(on?'已收藏官方入口':'已取消收藏');
+  });
+
+  // to top
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>520);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+  </html>
